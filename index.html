@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notchify — L'encoche de votre Mac, enfin utile</title>
+  <meta name="description" content="Notchify transforme le haut de l'écran de votre Mac en Dynamic Island : musique, calendrier, téléchargements, presse-papier, système, minuteur et compagnons animés. 100 % natif, 100 % local." />
+  <meta name="theme-color" content="#08090d" />
+  <meta property="og:title" content="Notchify — L'encoche de votre Mac, enfin utile" />
+  <meta property="og:description" content="Une Dynamic Island native pour macOS, avec ou sans encoche. Musique, calendrier, téléchargements, compagnons et plus." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/demo-poster.jpg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Notchify, accueil">
+      <span class="brand-pill" aria-hidden="true"><span></span></span>
+      Notchify
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#compagnons">Compagnons</a>
+      <a href="#confidentialite">Confidentialité</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <a class="btn btn-small" href="#telecharger">Télécharger</a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">Pour macOS 14 Sonoma et ultérieur</p>
+      <h1>L'encoche de votre Mac,<br /><span class="grad">enfin utile.</span></h1>
+      <p class="lead">
+        Notchify transforme le haut de votre écran en une petite île vivante.
+        Elle affiche ce qui compte, s'ouvre au survol et disparaît quand vous n'en avez pas besoin.
+        Avec ou sans encoche matérielle.
+      </p>
+      <div class="hero-cta" id="telecharger">
+        <a class="btn btn-primary appstore-link" href="support.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>
+          Bientôt sur le Mac App Store
+        </a>
+        <a class="btn btn-ghost" href="#fonctionnalites">Découvrir les fonctionnalités</a>
+      </div>
+
+      <figure class="screen">
+        <div class="screen-bezel">
+          <video class="screen-video" src="assets/demo.mp4" poster="assets/demo-poster.jpg"
+                 autoplay muted loop playsinline preload="metadata"
+                 aria-label="Démonstration : le notch replié montre la pochette du morceau, puis s'ouvre au survol sur le lecteur"></video>
+        </div>
+        <figcaption>Replié, il montre la pochette et un égaliseur. Au survol, il s'ouvre avec une animation à ressort.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ÉTATS REPLIÉS -->
+    <section class="section states">
+      <div class="section-head">
+        <h2>Discret quand il le faut</h2>
+        <p>Replié, Notchify reste une simple pilule noire dans le prolongement de la barre des menus. Elle change selon ce qui se passe sur votre Mac.</p>
+      </div>
+      <div class="pills">
+        <figure>
+          <img src="assets/pill-musique.webp" width="770" height="120" loading="lazy" alt="Notch replié avec la pochette du morceau et un égaliseur animé" />
+          <figcaption><strong>Musique</strong> Pochette et égaliseur en direct</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/pill-telechargement.webp" width="770" height="120" loading="lazy" alt="Notch replié affichant un téléchargement à 62 %" />
+          <figcaption><strong>Téléchargement</strong> La progression, sans ouvrir le navigateur</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/pill-chien.webp" width="770" height="120" loading="lazy" alt="Notch replié avec un petit chien en pixel art" />
+          <figcaption><strong>Au repos</strong> Votre compagnon vous tient compagnie</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FONCTIONNALITÉS PRINCIPALES -->
+    <section class="section" id="fonctionnalites">
+      <div class="section-head">
+        <h2>Tout ce dont vous avez besoin, en haut de l'écran</h2>
+        <p>Chaque module est branché sur les vraies données de votre Mac. Activez seulement ceux qui vous servent.</p>
+      </div>
+
+      <article class="feature">
+        <div class="feature-text">
+          <span class="tag tag-orange">Lecture</span>
+          <h3>Votre musique, d'un coup d'œil</h3>
+          <p>Pochette, titre, artiste et l'icône de l'app qui joue, détectée automatiquement : Musique, Spotify, Podcasts, Safari, Chrome, Brave, Arc… Barre de progression déplaçable, commandes de lecture et halo coloré assorti à la pochette.</p>
+          <ul class="checks">
+            <li>Mixeur audio par application (macOS 14.2+)</li>
+            <li>Disparaît quand rien ne joue, revient quand la souris approche</li>
+          </ul>
+        </div>
+        <div class="feature-media"><img src="assets/lecture.webp" width="1400" height="483" loading="lazy" alt="Notch déployé sur le lecteur : pochette, titre Nuit blanche, progression et commandes" /></div>
+      </article>
+
+      <article class="feature reverse">
+        <div class="feature-text">
+          <span class="tag tag-red">Calendrier et rappels</span>
+          <h3>Votre journée, sans ouvrir Calendrier</h3>
+          <p>Les sept prochains jours, les événements du jour sélectionné et vos rappels à cocher. Un bouton visio apparaît quand une réunion en ligne commence. Tous les comptes configurés dans Calendrier sont pris en charge.</p>
+          <ul class="checks">
+            <li>Événement « En cours » mis en avant</li>
+            <li>Rappels cochables directement depuis le notch</li>
+          </ul>
+        </div>
+        <div class="feature-media"><img src="assets/calendrier.webp" width="1400" height="483" loading="lazy" alt="Notch déployé sur le calendrier : mercredi 2 décembre, trois événements et quatre rappels" /></div>
+      </article>
+
+      <article class="feature">
+        <div class="feature-text">
+          <span class="tag tag-blue">Étagère et téléchargements</span>
+          <h3>Un vide-poche pour vos fichiers</h3>
+          <p>Glissez des fichiers sur le notch pour les garder sous la main, puis déposez-les ailleurs ou envoyez-les par AirDrop. Les téléchargements en cours s'y affichent avec leur taille, leur débit et le temps restant.</p>
+          <ul class="checks">
+            <li>Ouvrir, afficher dans le Finder ou AirDrop en un clic</li>
+            <li>Glisser le fichier hors du notch quand il est prêt</li>
+          </ul>
+        </div>
+        <div class="feature-media"><img src="assets/etagere.webp" width="1400" height="523" loading="lazy" alt="Étagère du notch montrant trois téléchargements en cours avec leur progression" /></div>
+      </article>
+
+      <div class="grid">
+        <div class="card">
+          <div class="icon" aria-hidden="true">📋</div>
+          <h4>Presse-papier</h4>
+          <p>Historique des textes, liens, images et fichiers copiés. Cliquez pour recopier, épinglez l'essentiel. Le texte des images est reconnu (OCR) pour les retrouver.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">📈</div>
+          <h4>Moniteur système</h4>
+          <p>Processeur, mémoire, débit réseau avec historique, batterie, disque et état thermique, en temps réel.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">⏱️</div>
+          <h4>Minuteur</h4>
+          <p>Lancez une séance de concentration ou un minuteur rapide. Le décompte reste visible dans le notch replié.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">✨</div>
+          <h4>Agents IA</h4>
+          <p>Suivez l'avancement de vos agents locaux (Claude Code, Codex, Antigravity) et sachez tout de suite quand ils ont besoin de vous.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">⛅️</div>
+          <h4>Météo</h4>
+          <p>La température et le ciel du moment, toujours visibles dans la barre d'onglets.</p>
+        </div>
+        <div class="card">
+          <div class="icon" aria-hidden="true">🪞</div>
+          <h4>Miroir caméra</h4>
+          <p>Un coup d'œil à votre tête avant un appel, directement depuis le notch.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPAGNONS -->
+    <section class="section companions" id="compagnons">
+      <div class="section-head">
+        <span class="tag tag-pink">Nouveau</span>
+        <h2>Un petit compagnon dans votre encoche</h2>
+        <p>Quand rien ne joue, un compagnon en pixel art s'installe dans le notch. Il dort, se réveille au survol et réagit à ce que fait votre Mac : batterie, processeur, musique écoutée, minuteurs terminés.</p>
+      </div>
+      <figure class="wide">
+        <img src="assets/compagnons.webp" width="1600" height="503" loading="lazy" alt="Huit compagnons dans le notch : chat, renard, chien, hamster, plante, poulpe, fantôme et robot" />
+      </figure>
+      <article class="feature reverse">
+        <div class="feature-text">
+          <h3>Il a son humeur, et elle dépend de vous</h3>
+          <p>Ouvrez l'onglet Compagnon pour le voir en grand, le caresser ou le réveiller. Son énergie suit la batterie, son agitation suit le processeur, sa bonne humeur grimpe quand vous écoutez de la musique.</p>
+          <ul class="checks">
+            <li>Chat et renard inclus</li>
+            <li>Chien, hamster, plante, poulpe, fantôme et robot dans le Pack Compagnon</li>
+          </ul>
+        </div>
+        <div class="feature-media"><img src="assets/compagnon-onglet.webp" width="1400" height="568" loading="lazy" alt="Onglet Compagnon déployé : un chat endormi, ses jauges d'humeur et le choix du compagnon" /></div>
+      </article>
+    </section>
+
+    <!-- NATIF + CONFIDENTIALITÉ -->
+    <section class="section" id="confidentialite">
+      <div class="duo">
+        <div class="card big">
+          <div class="icon" aria-hidden="true">🔒</div>
+          <h3>100 % local, zéro pistage</h3>
+          <p>Notchify fonctionne entièrement sur votre Mac, dans le bac à sable macOS. Pas de compte, pas de publicité, pas d'outil d'analyse. Vos morceaux, vos rendez-vous et votre presse-papier ne quittent jamais votre machine.</p>
+          <a class="link" href="privacy.html">Lire la politique de confidentialité →</a>
+        </div>
+        <div class="card big">
+          <div class="icon" aria-hidden="true">⚡️</div>
+          <h3>Natif, léger, soigné</h3>
+          <p>Écrit en Swift, SwiftUI et AppKit, sans dépendance externe. Il s'adapte à la largeur exacte de l'encoche des MacBook récents et crée la sienne sur les Mac qui n'en ont pas. Il fonctionne sur tous les Spaces et en plein écran.</p>
+          <a class="link" href="#faq">Configuration requise →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <h2>Questions fréquentes</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Mon Mac n'a pas d'encoche, est-ce que ça marche ?</summary>
+          <p>Oui. Sur un Mac sans encoche ou sur un écran externe, Notchify dessine sa propre pilule en haut au centre de l'écran. Sur un MacBook avec encoche, il s'aligne exactement dessus.</p>
+        </details>
+        <details>
+          <summary>Quelle version de macOS faut-il ?</summary>
+          <p>macOS 14 Sonoma ou ultérieur. Le mixeur audio par application demande macOS 14.2 ou plus récent.</p>
+        </details>
+        <details>
+          <summary>Pourquoi Notchify demande-t-il des autorisations ?</summary>
+          <p>Certains modules en ont besoin : Calendriers et Rappels pour l'agenda, Automatisation pour piloter Musique ou Spotify, Caméra pour le miroir, Audio système pour le mixeur. Tout est facultatif et se règle dans Réglages Système, Confidentialité et sécurité.</p>
+        </details>
+        <details>
+          <summary>Y a-t-il des achats intégrés ?</summary>
+          <p>Oui : Notchify Pro et des packs cosmétiques comme le Pack Compagnon. Ils passent uniquement par Apple. Pour les récupérer sur un autre Mac, ouvrez Réglages Notchify, Boutique, puis Restaurer les achats.</p>
+        </details>
+        <details>
+          <summary>Je peux choisir les modules affichés ?</summary>
+          <p>Oui. Dans les réglages, activez ou désactivez chaque module, choisissez l'onglet par défaut, le délai d'ouverture, le retour haptique et le lancement à l'ouverture de session.</p>
+        </details>
+      </div>
+      <p class="faq-more">Une autre question ? <a href="support.html">Rendez-vous sur la page d'assistance</a>.</p>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="final">
+      <h2>Donnez du caractère à votre encoche.</h2>
+      <div class="hero-cta">
+        <a class="btn btn-primary appstore-link" href="support.html">Bientôt sur le Mac App Store</a>
+        <a class="btn btn-ghost" href="support.html">Contacter le support</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">
+      <span class="brand-pill" aria-hidden="true"><span></span></span>
+      Notchify
+    </div>
+    <nav aria-label="Liens légaux">
+      <a href="privacy.html">Confidentialité</a>
+      <a href="support.html">Support</a>
+      <a href="mailto:imvalox.off@gmail.com">Contact</a>
+    </nav>
+    <p>© 2026 Notchify, Benjamin Brossier. Mac, macOS et App Store sont des marques d'Apple Inc.</p>
+  </footer>
+</body>
+</html>
