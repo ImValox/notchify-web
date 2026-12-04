@@ -3,90 +3,59 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notchify — Politique de confidentialité</title>
+  <meta name="theme-color" content="#08090d" />
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <title>Notchify — Politique de confidentialité / Privacy Policy</title>
-  <style>
-    :root { color-scheme: dark; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
-      background: #0b0c12;
-      color: #e8eaf2;
-      line-height: 1.65;
-    }
-    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
-    h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.02em; }
-    h2 { font-size: 1.2rem; margin: 32px 0 10px; color: #ffffff; }
-    p, li { color: #b7bccb; }
-    .badge {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(94, 140, 240, 0.16);
-      color: #8ab4ff;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .card {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      border-radius: 16px;
-      padding: 20px 24px;
-      margin: 24px 0;
-    }
-    a { color: #8ab4ff; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    hr { border: 0; border-top: 1px solid rgba(255, 255, 255, 0.1); margin: 44px 0; }
-    footer { margin-top: 48px; font-size: 0.9rem; color: #7e8496; }
-  </style>
+  <link rel="stylesheet" href="assets/site.css" />
 </head>
-<body>
-  <main>
-    <a href="index.html" style="display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;color:#9aa0b2;font-size:.9rem">← <img src="assets/icon-96.webp" width="24" height="24" alt="" style="border-radius:6px" /> Notchify</a><br />
-    <span class="badge">Notchify · macOS</span>
-    <h1>Politique de confidentialité</h1>
-    <p>Dernière mise à jour : 1er décembre 2026</p>
+<body data-page-title="p.metatitle">
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Notchify">
+      <img class="brand-icon" src="assets/icon-96.webp" width="32" height="32" alt="" />
+      Notchify
+    </a>
+    <nav class="nav-links" aria-label="Navigation">
+      <a href="index.html#fonctionnalites" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="index.html#compagnons" data-i18n="nav.companions">Compagnons</a>
+      <a href="privacy.html" data-i18n="nav.privacy">Confidentialité</a>
+      <a href="support.html" data-i18n="nav.support">Support</a>
+    </nav>
+    <label class="lang">
+      <span class="sr-only" data-i18n="nav.lang">Langue</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+      <select id="lang-select"><option value="fr" selected>Français</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option></select>
+    </label>
+  </header>
 
-    <div class="card">
-      <strong>En résumé :</strong> Notchify fonctionne à 100 % en local sur votre Mac. Nous ne créons aucun compte, ne collectons aucune donnée personnelle, n'affichons aucune publicité et n'utilisons aucun outil de suivi ou d'analyse.
-    </div>
-
-    <h2>1. Données traitées localement sur votre Mac</h2>
-    <p>Les fonctionnalités de Notchify (contrôle Apple Music / Spotify, mixeur audio CoreAudio, suivi des agents IA locaux, historique du presse-papier OCR, calendrier et rappels, moniteur système, étagère AirDrop et miroir caméra) s'exécutent exclusivement sur votre appareil dans le bac à sable macOS (<em>App Sandbox</em>). Aucune de ces données ne quitte votre Mac.</p>
-
-    <h2>2. Météo locale (position approximative)</h2>
-    <p>Si vous activez le widget Météo, Notchify détermine votre position approximative (arrondie à ~1 km, via CoreLocation si vous l'autorisez ou par géolocalisation IP via <code>get.geojs.io</code>) afin d'interroger le service météo <code>open-meteo.com</code>. Cette position approximative sert uniquement à afficher la météo locale : elle n'est ni stockée sur nos serveurs, ni liée à votre identité, ni utilisée à des fins de suivi.</p>
-
-    <h2>3. Achats intégrés</h2>
-    <p>Les achats intégrés (Notchify Pro et packs cosmétiques) sont traités exclusivement par Apple via StoreKit. Nous n'avons accès à aucune information bancaire ni à votre identifiant Apple.</p>
-
-    <h2>4. Contact</h2>
-    <p>Pour toute question relative à la confidentialité, contactez Benjamin Brossier à l'adresse : <a href="mailto:imvalox.off@gmail.com">imvalox.off@gmail.com</a>.</p>
-
-    <hr />
-
-    <h1>Privacy Policy (English)</h1>
-    <p>Last updated: December 1, 2026</p>
-
-    <div class="card">
-      <strong>Summary:</strong> Notchify runs 100% locally on your Mac. We do not require accounts, do not collect personal data, do not show ads, and do not use analytics or tracking SDKs.
-    </div>
-
-    <h2>1. On-Device Processing</h2>
-    <p>All core Notchify features (Apple Music &amp; Spotify controls, CoreAudio per-app audio mixer, local AI agent monitoring, OCR clipboard history, Calendar &amp; Reminders, System Monitor, AirDrop shelf, and Camera mirror) run strictly on your Mac inside macOS App Sandbox. None of this data leaves your device.</p>
-
-    <h2>2. Local Weather (Coarse Location)</h2>
-    <p>If you enable the Weather widget, Notchify sends an approximate location (rounded to ~1 km, via macOS Location Services if granted or IP geolocation via <code>get.geojs.io</code>) to <code>open-meteo.com</code> solely to fetch your local weather. This coarse location is never stored by us, never linked to your identity, and never used for tracking.</p>
-
-    <h2>3. In-App Purchases</h2>
-    <p>All in-app purchases (Notchify Pro and cosmetic packs) are processed exclusively by Apple via StoreKit. We never see your payment information or Apple Account.</p>
-
-    <h2>4. Contact</h2>
-    <p>For any privacy questions, contact Benjamin Brossier at <a href="mailto:imvalox.off@gmail.com">imvalox.off@gmail.com</a>.</p>
-
-    <footer>© 2026 Notchify — Benjamin Brossier · <a href="index.html">Accueil / Home</a> · <a href="support.html">Assistance / Support</a></footer>
+  <main class="doc">
+    <span class="tag tag-blue">Notchify · macOS</span>
+    <h1 data-i18n="t.priv.link">Politique de confidentialité</h1>
+    <p class="muted" data-i18n="p.updated">Dernière mise à jour : 1er décembre 2026</p>
+    <div class="doc-card" data-i18n="p.summary"><strong>En résumé :</strong> Notchify fonctionne à 100 % en local sur votre Mac. Aucun compte, aucune donnée personnelle collectée, aucune publicité et aucun outil de suivi ou d'analyse.</div>
+    <h2 data-i18n="p.h1">1. Données traitées localement</h2>
+    <p data-i18n="p.t1">Les fonctionnalités de Notchify (contrôle de Musique et Spotify, mixeur audio par application, suivi des agents IA locaux, historique du presse-papier avec OCR, calendrier et rappels, moniteur système, étagère AirDrop et miroir caméra) s'exécutent exclusivement sur votre Mac, dans le bac à sable macOS (App Sandbox). Aucune de ces données ne quitte votre appareil.</p>
+    <h2 data-i18n="p.h2">2. Météo locale (position approximative)</h2>
+    <p data-i18n="p.t2">Si vous activez le widget Météo, Notchify détermine une position approximative (arrondie à ~1 km, via les Services de localisation si vous l'autorisez ou par géolocalisation IP via <code>get.geojs.io</code>) pour interroger <code>open-meteo.com</code>. Elle sert uniquement à afficher la météo : elle n'est ni stockée par nous, ni liée à votre identité, ni utilisée à des fins de suivi.</p>
+    <h2 data-i18n="p.h3">3. Achats intégrés</h2>
+    <p data-i18n="p.t3">Les achats intégrés (Notchify Pro et packs cosmétiques) sont traités exclusivement par Apple via StoreKit. Nous n'avons accès à aucune information bancaire ni à votre identifiant Apple.</p>
+    <h2 data-i18n="p.h4">4. Contact</h2>
+    <p data-i18n="p.t4">Pour toute question relative à la confidentialité, contactez Benjamin Brossier : <a href="mailto:imvalox.off@gmail.com">imvalox.off@gmail.com</a>.</p>
   </main>
+  <footer class="footer">
+    <a class="brand" href="index.html">
+      <img class="brand-icon" src="assets/icon-96.webp" width="28" height="28" alt="" />
+      Notchify
+    </a>
+    <nav aria-label="Legal">
+      <a href="privacy.html" data-i18n="nav.privacy">Confidentialité</a>
+      <a href="support.html" data-i18n="nav.support">Support</a>
+      <a href="mailto:imvalox.off@gmail.com" data-i18n="foot.contact">Contact</a>
+    </nav>
+    <p data-i18n="foot.legal">© 2026 Notchify, Benjamin Brossier. Mac, macOS et App Store sont des marques d'Apple Inc.</p>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/i18n-runtime.js"></script>
 </body>
 </html>

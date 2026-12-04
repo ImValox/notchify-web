@@ -3,97 +3,62 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notchify — Assistance</title>
+  <meta name="theme-color" content="#08090d" />
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <title>Notchify — Assistance / Support</title>
-  <style>
-    :root { color-scheme: dark; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
-      background: #0b0c12;
-      color: #e8eaf2;
-      line-height: 1.65;
-    }
-    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
-    h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.02em; }
-    h2 { font-size: 1.2rem; margin: 32px 0 10px; color: #ffffff; }
-    p, li { color: #b7bccb; }
-    .badge {
-      display: inline-block;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(94, 140, 240, 0.16);
-      color: #8ab4ff;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .cta {
-      display: inline-block;
-      margin-top: 12px;
-      padding: 12px 20px;
-      border-radius: 12px;
-      background: #4f7cff;
-      color: #ffffff;
-      font-weight: 600;
-      text-decoration: none;
-    }
-    .cta:hover { background: #3f6bf0; }
-    .card {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      border-radius: 16px;
-      padding: 20px 24px;
-      margin: 24px 0;
-    }
-    a { color: #8ab4ff; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    hr { border: 0; border-top: 1px solid rgba(255, 255, 255, 0.1); margin: 44px 0; }
-    footer { margin-top: 48px; font-size: 0.9rem; color: #7e8496; }
-  </style>
+  <link rel="stylesheet" href="assets/site.css" />
 </head>
-<body>
-  <main>
-    <a href="index.html" style="display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;color:#9aa0b2;font-size:.9rem">← <img src="assets/icon-96.webp" width="24" height="24" alt="" style="border-radius:6px" /> Notchify</a><br />
-    <span class="badge">Notchify · Support</span>
-    <h1>Assistance Notchify</h1>
-    <p>Besoin d'aide avec Notchify sur macOS ? Écrivez-nous directement, nous répondons sous 24 à 48 h.</p>
+<body data-page-title="sp.metatitle">
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Notchify">
+      <img class="brand-icon" src="assets/icon-96.webp" width="32" height="32" alt="" />
+      Notchify
+    </a>
+    <nav class="nav-links" aria-label="Navigation">
+      <a href="index.html#fonctionnalites" data-i18n="nav.features">Fonctionnalités</a>
+      <a href="index.html#compagnons" data-i18n="nav.companions">Compagnons</a>
+      <a href="privacy.html" data-i18n="nav.privacy">Confidentialité</a>
+      <a href="support.html" data-i18n="nav.support">Support</a>
+    </nav>
+    <label class="lang">
+      <span class="sr-only" data-i18n="nav.lang">Langue</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+      <select id="lang-select"><option value="fr" selected>Français</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option></select>
+    </label>
+  </header>
 
-    <div class="card">
-      <strong>Contact direct :</strong><br />
-      E-mail : <a href="mailto:imvalox.off@gmail.com">imvalox.off@gmail.com</a><br />
-      <a class="cta" href="mailto:imvalox.off@gmail.com?subject=Support%20Notchify">Envoyer un e-mail</a>
+  <main class="doc">
+    <span class="tag tag-blue">Notchify · Support</span>
+    <h1 data-i18n="sp.title">Assistance Notchify</h1>
+    <p class="muted" data-i18n="sp.lead">Besoin d'aide avec Notchify ? Écrivez-nous, nous répondons sous 24 à 48 h.</p>
+    <div class="doc-card">
+      <strong data-i18n="sp.contact">Contact direct</strong><br />
+      <a href="mailto:imvalox.off@gmail.com">imvalox.off@gmail.com</a><br />
+      <a class="btn btn-primary doc-btn" data-mail-subject="sp.subject" href="mailto:imvalox.off@gmail.com?subject=Support%20Notchify" data-i18n="sp.btn">Envoyer un e-mail</a>
     </div>
-
-    <h2>Questions fréquentes</h2>
-    <ul>
-      <li><strong>Configuration requise :</strong> macOS 14.0 (Sonoma) ou ultérieur (macOS 14.2+ pour le mixeur audio par application). Fonctionne sur tous les Mac, avec ou sans encoche matérielle.</li>
-      <li><strong>Restaurer mes achats :</strong> ouvrez <em>Réglages Notchify → Boutique</em> puis cliquez sur <strong>Restaurer les achats</strong>.</li>
-      <li><strong>Autorisations macOS :</strong> certaines fonctions (Calendrier, Rappels, Caméra pour le miroir, Audio système pour le mixeur) demandent une autorisation dans <em>Réglages Système → Confidentialité et sécurité</em>.</li>
-      <li><strong>Suivi des agents IA :</strong> ouvrez <em>Réglages Notchify → Agents</em> pour autoriser le dossier local de vos agents (Claude Code, Codex, Antigravity) ou activer l'écoute locale.</li>
-    </ul>
-
-    <hr />
-
-    <h1>Notchify Support (English)</h1>
-    <p>Need help with Notchify for macOS? Reach out anytime — we usually reply within 24–48 hours.</p>
-
-    <div class="card">
-      <strong>Direct Contact:</strong><br />
-      Email: <a href="mailto:imvalox.off@gmail.com">imvalox.off@gmail.com</a><br />
-      <a class="cta" href="mailto:imvalox.off@gmail.com?subject=Notchify%20Support">Email Support</a>
+    <h2 data-i18n="faq.title">Questions fréquentes</h2>
+    <div class="faq faq-single">
+      <details open><summary data-i18n="sp.q1">Configuration requise</summary><p data-i18n="sp.a1">macOS 14.0 Sonoma ou ultérieur (macOS 14.2+ pour le mixeur audio par application). Fonctionne sur tous les Mac, avec ou sans encoche.</p></details>
+      <details><summary data-i18n="sp.q2">Restaurer mes achats</summary><p data-i18n="sp.a2">Ouvrez Réglages Notchify › Boutique, puis cliquez sur Restaurer les achats.</p></details>
+      <details><summary data-i18n="sp.q3">Autorisations macOS</summary><p data-i18n="sp.a3">Calendrier, Rappels, Caméra (miroir) et Audio système (mixeur) se règlent dans Réglages Système › Confidentialité et sécurité.</p></details>
+      <details><summary data-i18n="sp.q4">Suivi des agents IA</summary><p data-i18n="sp.a4">Ouvrez Réglages Notchify › Agents pour autoriser le dossier local de vos agents (Claude Code, Codex, Antigravity) ou activer l'écoute locale.</p></details>
     </div>
-
-    <h2>Frequently Asked Questions</h2>
-    <ul>
-      <li><strong>Requirements:</strong> macOS 14.0 (Sonoma) or later (macOS 14.2+ for the per-app audio mixer). Works on Macs with or without a hardware notch.</li>
-      <li><strong>Restore Purchases:</strong> open <em>Notchify Settings → Shop</em> and click <strong>Restore Purchases</strong>.</li>
-      <li><strong>macOS Permissions:</strong> optional modules (Calendar, Reminders, Camera mirror, System Audio for the mixer) can be granted in <em>System Settings → Privacy &amp; Security</em>.</li>
-      <li><strong>AI Agents Monitoring:</strong> open <em>Notchify Settings → Agents</em> to grant access to your local agent folders (Claude Code, Codex, Antigravity) or enable the local listener.</li>
-    </ul>
-
-    <footer>© 2026 Notchify — Benjamin Brossier · <a href="index.html">Accueil / Home</a> · <a href="privacy.html">Politique de confidentialité / Privacy Policy</a></footer>
   </main>
+  <footer class="footer">
+    <a class="brand" href="index.html">
+      <img class="brand-icon" src="assets/icon-96.webp" width="28" height="28" alt="" />
+      Notchify
+    </a>
+    <nav aria-label="Legal">
+      <a href="privacy.html" data-i18n="nav.privacy">Confidentialité</a>
+      <a href="support.html" data-i18n="nav.support">Support</a>
+      <a href="mailto:imvalox.off@gmail.com" data-i18n="foot.contact">Contact</a>
+    </nav>
+    <p data-i18n="foot.legal">© 2026 Notchify, Benjamin Brossier. Mac, macOS et App Store sont des marques d'Apple Inc.</p>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/i18n-runtime.js"></script>
 </body>
 </html>
